@@ -1,137 +1,427 @@
 <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Beranda — Panduan KP SI Unsri</title>
 
-<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Panduan KP SI Unsri</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-variant":"#dfe3e8","tertiary-container":"#705479","on-secondary-fixed":"#091c30","surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#1d477d","on-surface-variant":"#43474f","inverse-primary":"#a8c8ff","on-secondary-fixed-variant":"#37485e","surface-container":"#eaeef3","secondary":"#4e6076","on-tertiary-container":"#f0ccf8","inverse-on-surface":"#edf1f6","on-tertiary-fixed-variant":"#573d61","surface-bright":"#f6faff","on-background":"#171c20","on-tertiary":"#ffffff","on-secondary-container":"#54667c","tertiary":"#573d60","on-surface":"#171c20","surface-container-highest":"#dfe3e8","error":"#ba1a1a","outline":"#737780","background":"#f6faff","surface-tint":"#395f96","tertiary-fixed":"#f8d8ff","secondary-fixed-dim":"#b6c8e2","primary-fixed":"#d5e3ff","primary-container":"#395f96","on-primary-fixed":"#001b3c","primary-fixed-dim":"#a8c8ff","primary":"#1d477d","surface-container-high":"#e4e9ed","surface":"#f6faff","secondary-container":"#d2e4ff","tertiary-fixed-dim":"#ddbbe6","surface-dim":"#d6dadf","secondary-fixed":"#d2e4ff","on-tertiary-fixed":"#291233","on-error-container":"#93000a","inverse-surface":"#2c3135","on-error":"#ffffff","error-container":"#ffdad6","on-secondary":"#ffffff","surface-container-low":"#f0f4f9","on-primary-container":"#c6d9ff","outline-variant":"#c3c6d1","on-primary":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-xs":"0.25rem","space-sm":"0.5rem","space-md":"1rem","margin":"1rem","gutter":"1rem"},"fontFamily":{"label-small":["\"Roboto, system-ui, sans-serif\""],"headline-medium":["\"Roboto, system-ui, sans-serif\""],"title-small":["\"Roboto, system-ui, sans-serif\""],"headline-large":["\"Roboto, system-ui, sans-serif\""],"title-medium":["\"Roboto, system-ui, sans-serif\""],"display-small-mobile":["\"Roboto, system-ui, sans-serif\""],"body-large":["\"Roboto, system-ui, sans-serif\""],"headline-small":["\"Roboto, system-ui, sans-serif\""],"display-small":["\"Roboto, system-ui, sans-serif\""],"label-medium":["\"Roboto, system-ui, sans-serif\""],"body-small":["\"Roboto, system-ui, sans-serif\""],"title-large":["\"Roboto, system-ui, sans-serif\""],"label-large":["\"Roboto, system-ui, sans-serif\""],"body-medium":["\"Roboto, system-ui, sans-serif\""]},"fontSize":{"label-small":["11px",{"lineHeight":"16px","letterSpacing":"0.5px","fontWeight":"500"}],"headline-medium":["28px",{"lineHeight":"36px","fontWeight":"400"}],"title-small":["14px",{"lineHeight":"20px","fontWeight":"500"}],"headline-large":["32px",{"lineHeight":"40px","fontWeight":"400"}],"title-medium":["16px",{"lineHeight":"24px","letterSpacing":"0.15px","fontWeight":"500"}],"display-small-mobile":["32px",{"lineHeight":"40px","fontWeight":"400"}],"body-large":["16px",{"lineHeight":"24px","letterSpacing":"0.5px","fontWeight":"400"}],"headline-small":["24px",{"lineHeight":"32px","fontWeight":"400"}],"display-small":["36px",{"lineHeight":"44px","fontWeight":"400"}],"label-medium":["12px",{"lineHeight":"16px","fontWeight":"500"}],"body-small":["12px",{"lineHeight":"16px","letterSpacing":"0.4px","fontWeight":"400"}],"title-large":["22px",{"lineHeight":"28px","fontWeight":"400"}],"label-large":["14px",{"lineHeight":"20px","letterSpacing":"0.1px","fontWeight":"500"}],"body-medium":["14px",{"lineHeight":"20px","letterSpacing":"0.25px","fontWeight":"400"}]}}}}</script><style>
-    body {
-      min-height: max(884px, 100dvh);
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300..500,0..1,0" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#1E3A8A',
+              light: '#2563EB',
+              soft: '#EFF6FF',
+              dark: '#172554',
+            },
+            accent: {
+              DEFAULT: '#F59E0B',
+              soft: '#FFFBEB',
+              border: '#FDE68A',
+              text: '#B45309',
+            },
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: 'Inter', system-ui, sans-serif;
     }
-  </style>
-  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><h1 class="font-title-large text-title-large text-on-surface truncate">Beranda</h1><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-20 bg-surface flex-1"><div class="flex flex-col w-full gap-5 pb-4">
-<section class="relative overflow-hidden rounded-xl bg-secondary-container text-on-secondary-container p-4 shadow-sm">
-<div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-primary/10 pointer-events-none"></div>
-<div class="absolute right-6 -bottom-8 w-20 h-20 rounded-full bg-primary/5 pointer-events-none"></div>
-<div class="relative flex flex-col gap-3">
-<div class="flex items-center justify-between gap-2">
-<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-primary text-on-primary font-label-small text-label-small">
-<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">campaign</span>
-          Info Penting
-        </span>
-<span class="font-label-small text-label-small text-on-secondary-container/80">Fasilkom Unsri</span>
-</div>
-<div class="flex flex-col gap-1">
-<h2 class="font-title-medium text-title-medium text-on-secondary-container font-medium">
-          Pemberitahuan Kampus Bukit
-        </h2>
-<p class="font-body-medium text-body-medium text-on-secondary-container/90">
-          Pemusatan pengurusan surat pengantar KP dilakukan di Kampus Bukit untuk mahasiswa Indralaya dan Bukit.
-        </p>
-</div>
-<div class="pt-1 flex items-center gap-3">
-<button class="inline-flex items-center gap-2 h-10 px-5 rounded-full bg-primary text-on-primary font-label-large text-label-large shadow-sm active:scale-95 transition-transform" id="audio-toggle-btn" type="button">
-<span class="material-symbols-outlined text-[20px]" id="audio-icon" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
-<span id="audio-label">Putar Audio Pengantar • 00:30</span>
-</button>
-</div>
-</div>
-</section>
-<section class="flex flex-col gap-3">
-<div class="flex items-center justify-between px-1">
-<h2 class="font-title-medium text-title-medium text-on-surface">Menu Panduan KP</h2>
-<span class="font-label-medium text-label-medium text-on-surface-variant">6 Topik</span>
-</div>
-<div class="flex flex-col gap-2.5">
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">fact_check</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Syarat KP</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Ketentuan SKS &amp; prasyarat akademik</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">route</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Alur &amp; Surat</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Tahapan pengajuan surat pengantar</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">folder_open</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Berkas Wajib</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Template formulir &amp; dokumen KP</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">supervisor_account</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Bimbingan</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Aturan &amp; logbook dosen pembimbing</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">menu_book</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Laporan Akhir</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Format penulisan &amp; pengumpulan</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-<a class="flex items-center justify-between gap-3 p-4 rounded-xl bg-surface-container-low hover:bg-surface-container active:scale-[0.99] transition-all shadow-sm" href="#">
-<div class="flex items-center gap-3.5 min-w-0">
-<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[24px]">play_circle</span>
-</div>
-<div class="flex flex-col min-w-0">
-<span class="font-title-small text-title-small text-on-surface truncate">Video Alur</span>
-<span class="font-body-small text-body-small text-on-surface-variant truncate">Tutorial visual pendaftaran KP</span>
-</div>
-</div>
-<span class="material-symbols-outlined text-[24px] text-on-surface-variant shrink-0">chevron_right</span>
-</a>
-</div>
-</section>
-</div>
-<script>
-  (function () {
-    const btn = document.getElementById('audio-toggle-btn');
-    const icon = document.getElementById('audio-icon');
-    const label = document.getElementById('audio-label');
-    if (!btn || !icon || !label) return;
 
-    let playing = false;
-    btn.addEventListener('click', function () {
-      playing = !playing;
-      if (playing) {
-        icon.textContent = 'pause';
-        label.textContent = 'Memutar Audio \u2022 00:30';
-      } else {
-        icon.textContent = 'play_arrow';
-        label.textContent = 'Putar Audio Pengantar \u2022 00:30';
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .desktop-backdrop {
+      background-color: #F1F5F9;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-up {
+      opacity: 0;
+      animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .delay-1 { animation-delay: 0.06s; }
+    .delay-2 { animation-delay: 0.12s; }
+    .delay-3 { animation-delay: 0.18s; }
+
+    /* Animasi bar audio aktif */
+    @keyframes wavePulse {
+      0%, 100% { transform: scaleY(0.4); }
+      50% { transform: scaleY(1); }
+    }
+    .playing .wave-bar {
+      animation: wavePulse 0.8s ease-in-out infinite;
+    }
+    .playing .wave-bar:nth-child(2) { animation-delay: 0.15s; }
+    .playing .wave-bar:nth-child(3) { animation-delay: 0.3s; }
+    .playing .wave-bar:nth-child(4) { animation-delay: 0.45s; }
+  </style>
+</head>
+<body class="desktop-backdrop text-slate-900 min-h-[100dvh] flex items-center justify-center sm:py-6">
+
+  <!-- App Shell -->
+  <div class="w-full max-w-[430px] h-[100dvh] sm:h-[840px] bg-slate-50/70 sm:rounded-[32px] sm:border sm:border-slate-200/90 sm:shadow-[0_24px_60px_-15px_rgba(15,23,42,0.12)] flex flex-col overflow-hidden relative">
+
+    <!-- Header -->
+    <header class="shrink-0 bg-white/90 backdrop-blur-md border-b border-slate-200/70 px-5 h-16 flex items-center justify-between z-20">
+      <div class="flex flex-col">
+        <span class="text-[11px] font-medium text-slate-400 leading-none">SI Fasilkom Unsri</span>
+        <h1 class="font-display text-[18px] font-bold tracking-[-0.02em] text-slate-900 mt-1 leading-none">
+          Panduan KP
+        </h1>
+      </div>
+
+      <a href="index.html" aria-label="Kembali ke halaman pembuka" class="sfx-link w-9 h-9 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 flex items-center justify-center text-slate-500 hover:text-brand transition-colors active:scale-95">
+        <span class="material-symbols-outlined text-[19px]">school</span>
+      </a>
+    </header>
+
+    <!-- Scrollable Main Content -->
+    <main class="flex-1 overflow-y-auto no-scrollbar px-5 py-5 flex flex-col gap-5">
+
+      <!-- 1. Banner Info Lintas Kampus (Aksen Kuning Emas Minimalis) -->
+      <section class="animate-fade-up rounded-2xl bg-accent-soft border border-accent-border p-4 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <div class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.06em] text-accent-text">
+              Info Surat Pengantar
+            </span>
+          </div>
+          <span class="text-[11px] font-medium text-amber-700/70">Indralaya &amp; Bukit</span>
+        </div>
+
+        <p class="text-[13.5px] leading-[1.55] text-slate-700">
+          Pengurusan surat pengantar KP kini dipusatkan di <strong class="font-semibold text-slate-900">Kampus Palembang (Bukit)</strong>, lalu didistribusikan ke Indralaya.
+        </p>
+
+        <a href="prosedur.html" class="sfx-link inline-flex items-center gap-1 self-start text-[12.5px] font-semibold text-accent-text hover:text-amber-800 transition-colors mt-0.5">
+          <span>Lihat alur lintas kampus</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+        </a>
+      </section>
+
+      <!-- 2. Pemutar Audio Pengantar (Slot Multimedia Audio) -->
+      <section class="animate-fade-up delay-1">
+        <button id="audio-btn" type="button" aria-label="Putar atau jeda audio pengantar beranda" class="w-full rounded-2xl bg-white border border-slate-200/90 hover:border-brand/30 p-3.5 flex items-center justify-between gap-3 transition-all active:scale-[0.99] text-left">
+          <div class="flex items-center gap-3 min-w-0">
+            <div id="audio-icon-wrap" class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center shrink-0 transition-colors">
+              <span id="audio-icon" class="material-symbols-outlined text-[21px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span id="audio-title" class="font-display text-[13.5px] font-semibold text-slate-900 truncate">
+                Audio Pengantar Panduan
+              </span>
+              <span id="audio-sub" class="text-[12px] text-slate-500 truncate">
+                Ringkasan cepat cara pakai • <span id="audio-time">00:30</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Mini Equalizer Indicator -->
+          <div id="audio-wave" class="flex items-center gap-[3px] h-5 pr-1 shrink-0">
+            <span class="wave-bar w-[2.5px] h-2.5 rounded-full bg-slate-300 transition-colors"></span>
+            <span class="wave-bar w-[2.5px] h-4 rounded-full bg-slate-300 transition-colors"></span>
+            <span class="wave-bar w-[2.5px] h-3 rounded-full bg-slate-300 transition-colors"></span>
+            <span class="wave-bar w-[2.5px] h-2 rounded-full bg-slate-300 transition-colors"></span>
+          </div>
+        </button>
+      </section>
+
+      <!-- 3. Grid 6 Menu Utama Panduan KP -->
+      <section class="animate-fade-up delay-2 flex flex-col gap-3">
+        <div class="flex items-center justify-between px-0.5">
+          <h2 class="font-display text-[14.5px] font-bold tracking-[-0.01em] text-slate-900">
+            Eksplorasi Materi KP
+          </h2>
+          <span class="text-[12px] font-medium text-slate-400">6 Topik</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <!-- Menu 1: Syarat KP -->
+          <a href="pengenalan.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">fact_check</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Syarat KP</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">SKS &amp; kesiapan awal</p>
+            </div>
+          </a>
+
+          <!-- Menu 2: Alur & Surat -->
+          <a href="prosedur.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">route</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Alur &amp; Surat</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">Prosedur Bukit–Layu</p>
+            </div>
+          </a>
+
+          <!-- Menu 3: Berkas Wajib -->
+          <a href="berkas.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">folder_open</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Berkas Wajib</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">Cek kelengkapan arsip</p>
+            </div>
+          </a>
+
+          <!-- Menu 4: Pelaksanaan & Bimbingan -->
+          <a href="pelaksanaan.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">supervisor_account</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Bimbingan</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">Instansi &amp; dosen KP</p>
+            </div>
+          </a>
+
+          <!-- Menu 5: Laporan Akhir -->
+          <a href="laporan.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">menu_book</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Laporan Akhir</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">Format bab &amp; seminar</p>
+            </div>
+          </a>
+
+          <!-- Menu 6: Video Alur -->
+          <a href="video.html" class="sfx-link group rounded-2xl bg-white border border-slate-200/90 hover:border-brand/40 p-4 flex flex-col justify-between gap-4 transition-all duration-200 active:scale-[0.98]">
+            <div class="flex items-center justify-between">
+              <div class="w-10 h-10 rounded-xl bg-brand-soft text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[21px]">play_circle</span>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-slate-300 group-hover:text-brand transition-colors">north_east</span>
+            </div>
+            <div>
+              <h3 class="font-display text-[14px] font-semibold text-slate-900 leading-snug">Video Alur</h3>
+              <p class="text-[12px] text-slate-500 mt-0.5 leading-snug">Visualisasi singkat KP</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Pintasan Mulai Berurutan (Navigasi Komposit) -->
+      <section class="animate-fade-up delay-3 pb-2">
+        <a href="pengenalan.html" class="sfx-link w-full rounded-2xl bg-brand hover:bg-brand-dark text-white p-4 flex items-center justify-between gap-3 transition-all active:scale-[0.99]">
+          <div class="flex flex-col">
+            <span class="text-[11px] font-medium text-blue-200">Baru mulai persiapan KP?</span>
+            <span class="font-display text-[14px] font-semibold mt-0.5">Ikuti panduan dari Tahap 1</span>
+          </div>
+          <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+          </div>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Seragam 5 Menu) -->
+    <nav aria-label="Navigasi utama" class="shrink-0 bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-2 h-[72px] flex items-center justify-around z-20">
+      <a href="beranda.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 flex-1 py-1.5 text-brand">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">home</span>
+        <span class="text-[11px] font-semibold">Beranda</span>
+      </a>
+      <a href="prosedur.html" class="sfx-link flex flex-col items-center justify-center gap-1 flex-1 py-1.5 text-slate-400 hover:text-slate-700 transition-colors">
+        <span class="material-symbols-outlined text-[22px]">route</span>
+        <span class="text-[11px] font-medium">Alur</span>
+      </a>
+      <a href="video.html" class="sfx-link flex flex-col items-center justify-center gap-1 flex-1 py-1.5 text-slate-400 hover:text-slate-700 transition-colors">
+        <span class="material-symbols-outlined text-[22px]">play_circle</span>
+        <span class="text-[11px] font-medium">Video</span>
+      </a>
+      <a href="faq.html" class="sfx-link flex flex-col items-center justify-center gap-1 flex-1 py-1.5 text-slate-400 hover:text-slate-700 transition-colors">
+        <span class="material-symbols-outlined text-[22px]">help</span>
+        <span class="text-[11px] font-medium">FAQ</span>
+      </a>
+      <a href="tentang.html" class="sfx-link flex flex-col items-center justify-center gap-1 flex-1 py-1.5 text-slate-400 hover:text-slate-700 transition-colors">
+        <span class="material-symbols-outlined text-[22px]">info</span>
+        <span class="text-[11px] font-medium">Tentang</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- Aset Audio (Tinggal taruh file asli di folder assets/audio/) -->
+  <audio id="intro-audio" src="assets/audio/pengantar-beranda.mp3" preload="none"></audio>
+  <audio id="sfx-click" src="assets/audio/click.mp3" preload="none"></audio>
+
+  <script>
+    (function () {
+      const audioBtn = document.getElementById('audio-btn');
+      const audioIcon = document.getElementById('audio-icon');
+      const audioTitle = document.getElementById('audio-title');
+      const audioTime = document.getElementById('audio-time');
+      const audioWave = document.getElementById('audio-wave');
+      const waveBars = audioWave.querySelectorAll('.wave-bar');
+      const introAudio = document.getElementById('intro-audio');
+      const clickAudio = document.getElementById('sfx-click');
+
+      let isPlaying = false;
+      let useRealAudio = false;
+      let simTimer = null;
+      let simSeconds = 30;
+
+      function formatTime(sec) {
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
       }
-    });
-  })();
-</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="bg-secondary-container text-on-secondary-container"><div class="flex justify-around items-center h-20 px-space-sm"><a aria-current="page" class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] flex-1 h-16 rounded-full transition-colors bg-secondary-container text-on-secondary-container" data-path="beranda" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">home</span></div><span class="font-label-medium text-label-medium">Beranda</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] flex-1 h-16 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="alur" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">timeline</span></div><span class="font-label-medium text-label-medium">Alur</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] flex-1 h-16 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="video" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">play_circle</span></div><span class="font-label-medium text-label-medium">Video</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] flex-1 h-16 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">help</span></div><span class="font-label-medium text-label-medium">FAQ</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[44px] min-h-[44px] flex-1 h-16 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="tentang" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">info</span></div><span class="font-label-medium text-label-medium">Tentang</span></a></div></nav></body></html>
+
+      function setPlayingUI(playing) {
+        isPlaying = playing;
+        audioIcon.textContent = playing ? 'pause' : 'play_arrow';
+        audioTitle.textContent = playing ? 'Memutar Audio Pengantar...' : 'Audio Pengantar Panduan';
+        audioWave.classList.toggle('playing', playing);
+        waveBars.forEach(bar => {
+          bar.classList.toggle('bg-brand', playing);
+          bar.classList.toggle('bg-slate-300', !playing);
+        });
+      }
+
+      function stopSimulation() {
+        clearInterval(simTimer);
+        simTimer = null;
+      }
+
+      introAudio.addEventListener('loadedmetadata', () => {
+        if (introAudio.duration && !isNaN(introAudio.duration)) {
+          useRealAudio = true;
+          audioTime.textContent = formatTime(introAudio.duration);
+        }
+      });
+
+      introAudio.addEventListener('timeupdate', () => {
+        if (useRealAudio && introAudio.duration) {
+          const remaining = Math.max(0, introAudio.duration - introAudio.currentTime);
+          audioTime.textContent = formatTime(remaining);
+        }
+      });
+
+      introAudio.addEventListener('ended', () => {
+        setPlayingUI(false);
+        if (introAudio.duration) {
+          audioTime.textContent = formatTime(introAudio.duration);
+        }
+      });
+
+      audioBtn.addEventListener('click', () => {
+        if (!isPlaying) {
+          // Coba putar file MP3 asli terlebih dahulu; jika belum ada filenya, jalankan simulasi halus
+          const playPromise = introAudio.play();
+          if (playPromise !== undefined) {
+            playPromise.then(() => {
+              useRealAudio = true;
+              setPlayingUI(true);
+            }).catch(() => {
+              useRealAudio = false;
+              setPlayingUI(true);
+              stopSimulation();
+              simTimer = setInterval(() => {
+                if (simSeconds > 0) {
+                  simSeconds--;
+                  audioTime.textContent = formatTime(simSeconds);
+                } else {
+                  stopSimulation();
+                  simSeconds = 30;
+                  audioTime.textContent = '00:30';
+                  setPlayingUI(false);
+                }
+              }, 1000);
+            });
+          }
+        } else {
+          if (useRealAudio) {
+            introAudio.pause();
+          } else {
+            stopSimulation();
+          }
+          setPlayingUI(false);
+        }
+      });
+
+      // SFX klik lembut saat berpindah halaman
+      function playSoftClick() {
+        if (clickAudio && clickAudio.readyState >= 2) {
+          clickAudio.currentTime = 0;
+          clickAudio.play().catch(() => {});
+          return;
+        }
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          const ctx = new AudioCtx();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, ctx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(280, ctx.currentTime + 0.05);
+          gain.gain.setValueAtTime(0.04, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.05);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.05);
+        } catch (e) {}
+      }
+
+      document.querySelectorAll('.sfx-link').forEach(link => {
+        link.addEventListener('click', () => playSoftClick());
+      });
+    })();
+  </script>
+</body>
+</html>

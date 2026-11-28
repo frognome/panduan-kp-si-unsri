@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Panduan KP SI Unsri — Media Interaktif Kerja Praktik</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300..500,0..1,0" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#1E3A8A',
+              light: '#2563EB',
+              soft: '#EFF6FF',
+              dark: '#172554',
+            },
+            accent: {
+              DEFAULT: '#F59E0B',
+              soft: '#FFFBEB',
+              text: '#B45309',
+            },
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    /* Animasi masuk bertahap yang halus */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes subtleFloat {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .animate-fade-up {
+      opacity: 0;
+      animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-1 { animation-delay: 0.08s; }
+    .delay-2 { animation-delay: 0.16s; }
+    .delay-3 { animation-delay: 0.24s; }
+    .delay-4 { animation-delay: 0.32s; }
+
+    .animate-float {
+      animation: subtleFloat 4.5s ease-in-out infinite;
+    }
+
+    .page-exit {
+      opacity: 0;
+      transform: scale(0.985);
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+
+    /* Pola titik halus khusus latar belakang desktop */
+    .desktop-backdrop {
+      background-color: #F1F5F9;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="desktop-backdrop text-slate-900 min-h-[100dvh] flex items-center justify-center sm:py-6">
+
+  <!-- App Shell: Penuh di HP, Bingkai Rapi di Desktop -->
+  <div id="app-shell" class="w-full max-w-[430px] min-h-[100dvh] sm:min-h-[820px] sm:max-h-[860px] bg-white sm:rounded-[32px] sm:border sm:border-slate-200/90 sm:shadow-[0_24px_60px_-15px_rgba(15,23,42,0.12)] flex flex-col justify-between px-6 pt-8 pb-7 relative overflow-hidden">
+
+    <!-- Aksen cahaya radial ultra-halus di sudut atas -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-brand-soft opacity-70 blur-3xl"></div>
+
+    <!-- Top Bar: Identitas Instansi -->
+    <header class="relative z-10 flex items-center justify-between animate-fade-up">
+      <div class="inline-flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-accent"></span>
+        <span class="text-[11px] font-semibold tracking-[0.12em] uppercase text-slate-500">
+          Sistem Informasi • Fasilkom Unsri
+        </span>
+      </div>
+      <span class="text-[11px] font-medium text-slate-400">v1.0</span>
+    </header>
+
+    <!-- Main Hero Content -->
+    <main class="relative z-10 flex flex-col items-center text-center my-auto py-8">
+
+      <!-- Minimalist Vector Emblem -->
+      <button id="emblem-btn" type="button" aria-label="Logo Panduan KP SI Unsri" class="animate-fade-up delay-1 group relative mb-8 focus:outline-none">
+        <div class="animate-float w-24 h-24 rounded-[26px] bg-slate-50 border border-slate-200/90 shadow-[0_8px_24px_-8px_rgba(30,58,138,0.16)] flex items-center justify-center transition-transform duration-300 group-hover:scale-105 group-active:scale-95">
+          <!-- Ikon Vektor Ringkas: Peta Panduan & Topi Akademik -->
+          <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="8" y="9" width="26" height="30" rx="6" fill="#1E3A8A" />
+            <path d="M15 19H27M15 24.5H24M15 30H21" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="34" cy="32" r="8.5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+            <path d="M30.8 32.1L33 34.3L37.4 29.8" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </button>
+
+      <!-- Judul & Subjudul -->
+      <div class="animate-fade-up delay-2 max-w-[310px]">
+        <h1 class="font-display text-[32px] leading-[1.15] font-extrabold tracking-[-0.03em] text-slate-900">
+          Panduan KP<br />
+          <span class="text-brand">SI Unsri</span>
+        </h1>
+        <p class="mt-3.5 text-[14.5px] leading-[1.6] text-slate-500">
+          Peta panduan interaktif syarat, berkas, dan alur surat pengantar lintas Kampus Indralaya &amp; Bukit.
+        </p>
+      </div>
+
+      <!-- Highlights Ringkas (Pengganti kotak bertumpuk AI) -->
+      <div class="animate-fade-up delay-3 mt-8 w-full border-t border-b border-slate-100 py-4 grid grid-cols-3 divide-x divide-slate-100">
+        <div class="flex flex-col items-center gap-1 px-2">
+          <span class="material-symbols-outlined text-[20px] text-brand">route</span>
+          <span class="text-[11.5px] font-medium text-slate-700">Alur Jelas</span>
+        </div>
+        <div class="flex flex-col items-center gap-1 px-2">
+          <span class="material-symbols-outlined text-[20px] text-brand">graphic_eq</span>
+          <span class="text-[11.5px] font-medium text-slate-700">Audio &amp; Video</span>
+        </div>
+        <div class="flex flex-col items-center gap-1 px-2">
+          <span class="material-symbols-outlined text-[20px] text-brand">checklist</span>
+          <span class="text-[11.5px] font-medium text-slate-700">Cek Berkas</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom CTA & Footer -->
+    <footer class="relative z-10 flex flex-col gap-4 animate-fade-up delay-4">
+      <a id="start-btn" href="beranda.html" class="w-full h-[52px] rounded-2xl bg-brand hover:bg-brand-dark text-white font-display font-semibold text-[15px] tracking-[-0.01em] flex items-center justify-center gap-2 shadow-[0_10px_24px_-8px_rgba(30,58,138,0.45)] active:scale-[0.98] transition-all duration-200">
+        <span>Mulai Jelajahi</span>
+        <span class="material-symbols-outlined text-[20px] transition-transform duration-200">arrow_forward</span>
+      </a>
+
+      <p class="text-center text-[11.5px] text-slate-400 leading-relaxed">
+        Media pendukung mahasiswa • Bukan pengganti pedoman resmi prodi
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Opsional: Audio SFX Klik (otomatis terpakai jika file tersedia di assets/audio/click.mp3) -->
+  <audio id="sfx-click" src="assets/audio/click.mp3" preload="none"></audio>
+
+  <script>
+    (function () {
+      const shell = document.getElementById('app-shell');
+      const startBtn = document.getElementById('start-btn');
+      const emblemBtn = document.getElementById('emblem-btn');
+      const clickAudio = document.getElementById('sfx-click');
+
+      // Efek suara klik halus (pakai MP3 jika sudah ada, fallback ke nada lembut Web Audio API)
+      function playSoftClick() {
+        if (clickAudio && clickAudio.readyState >= 2) {
+          clickAudio.currentTime = 0;
+          clickAudio.play().catch(() => {});
+          return;
+        }
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          const ctx = new AudioCtx();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, ctx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(280, ctx.currentTime + 0.06);
+          gain.gain.setValueAtTime(0.06, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.06);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.06);
+        } catch (e) {}
+      }
+
+      if (emblemBtn) {
+        emblemBtn.addEventListener('click', playSoftClick);
+      }
+
+      if (startBtn) {
+        startBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          playSoftClick();
+          shell.classList.add('page-exit');
+          const targetUrl = startBtn.getAttribute('href');
+          setTimeout(function () {
+            window.location.href = targetUrl;
+          }, 220);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
